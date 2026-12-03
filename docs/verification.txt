@@ -1,0 +1,7 @@
+$ PORT=5296 sh tests/run.sh > /tmp/landing-check.txt 2>&1; tail -2 /tmp/landing-check.txt; grep -q 'PAGE OK' /tmp/landing-check.txt && echo LANDING OK
+
+PAGE 12/12
+PAGE OK
+LANDING OK
+
+[exit code 0]
